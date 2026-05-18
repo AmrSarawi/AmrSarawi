@@ -36,7 +36,7 @@ Currently, I am focused on strengthening my knowledge in deep learning, image cl
 
 ## Featured Projects
 
-### 🕶️ Hope Glasses
+### 🕶️ ArSL Translator Glasses 
 A smart glasses project focused on assisting communication for deaf and hard-of-hearing individuals using AI and computer vision technologies. The system is designed to recognize sign language and hand movements, convert them into speech, and display spoken words as text through an integrated smart glasses solution.
 
 ### 🌸 Oxford 102 Flower Classifier
